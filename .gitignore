@@ -1,0 +1,4 @@
+# Generated distribution assets
+/docs/downloads/
+__pycache__/
+.DS_Store
