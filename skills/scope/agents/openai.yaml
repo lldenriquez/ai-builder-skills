@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope"
+  short_description: "Turn an idea into an executable scope"
+  default_prompt: "Use $scope to turn my idea into an actionable specification."
