@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Five free, instruction-only AI skills for understanding, scoping, challenging, verifying, and recapping your work.">
+  <title>AI Builder Skills — five practical AI workflows</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top">AI BUILDER<span> / </span>SKILLS</a>
+    <nav aria-label="Site navigation">
+      <a href="#skills">The skills</a>
+      <a href="#install">Installation</a>
+      <a href="https://github.com/lldenriquez/ai-builder-skills">GitHub</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">A free, open-source skill pack</p>
+        <h1>Build better<br>things with <em>AI.</em></h1>
+        <p class="lede">I start by talking through an idea. These five reusable skills help turn that rough thought into something scoped, challenged, built, and verified.</p>
+        <div class="actions">
+          <a class="primary" href="downloads/ai-builder-skills-v0.1.0.zip" download>Download all five <span aria-hidden="true">↘</span></a>
+          <a class="secondary" href="#install">How to install</a>
+        </div>
+        <p class="release">v0.1.0 development preview · MIT license · no scripts or API keys</p>
+      </div>
+      <div class="hero-card" aria-label="The five skills in a building workflow">
+        <div class="card-head"><span>THE BUILDING WORKFLOW</span><span class="dot"></span></div>
+        <ol class="workflow">
+          <li class="build"><span>Speak the idea</span><small>Dictate</small></li>
+          <li><code>/in-your-own-words</code><small>Align &amp; clarify</small></li>
+          <li><code>/scope</code><small>Define</small></li>
+          <li><code>/challenge</code><small>Question</small></li>
+          <li class="build"><span>Build</span><small>Execute</small></li>
+          <li><code>/verify</code><small>Validate &amp; iterate</small></li>
+        </ol>
+        <div class="checkpoint"><code>/recap</code><small>Check in at any point.</small></div>
+        <p>Use any skill independently. Recap is a recurring checkpoint, not the end of the workflow.</p>
+      </div>
+    </section>
+    <section class="section wrap" id="skills">
+      <div class="section-heading"><h2>The five skills</h2><p>Each one solves a distinct problem. Install the full pack or just the skills you want.</p></div>
+      <div class="skill-list">
+        <article class="skill"><div class="skill-main"><code>/recap</code><h3>Recover context.</h3><p>Check in anytime, especially during a multi-hour build. Recover the goal, completed work, decisions, blockers and next steps without rereading an entire session.</p><blockquote>“Recap our progress. Don't change anything.”</blockquote></div><a class="download" href="downloads/recap.zip" download>Download ZIP <span aria-hidden="true">↘</span></a></article>
+        <article class="skill"><div class="skill-main"><code>/in-your-own-words</code><h3>Confirm understanding.</h3><p>Have your AI restate the outcome, constraints and assumptions, then correct and iterate until you agree on what is being built.</p><blockquote>“Explain what you think I want before doing it.”</blockquote></div><a class="download" href="downloads/in-your-own-words.zip" download>Download ZIP <span aria-hidden="true">↘</span></a></article>
+        <article class="skill"><div class="skill-main"><code>/scope</code><h3>Define what done means.</h3><p>Turn a rough idea into a bounded specification with deliverables, milestones and acceptance criteria.</p><blockquote>“Turn this into an executable v1 scope.”</blockquote></div><a class="download" href="downloads/scope.zip" download>Download ZIP <span aria-hidden="true">↘</span></a></article>
+        <article class="skill"><div class="skill-main"><code>/challenge</code><h3>Don't settle for agreement.</h3><p>Stress-test a plan, surface assumptions and compare simpler alternatives with honest trade-offs.</p><blockquote>“Challenge this approach. What am I overlooking?”</blockquote></div><a class="download" href="downloads/challenge.zip" download>Download ZIP <span aria-hidden="true">↘</span></a></article>
+        <article class="skill"><div class="skill-main"><code>/verify</code><h3>Trust evidence, not claims.</h3><p>Inspect real work against requirements, run available checks and report what passed, failed or remains untested.</p><blockquote>“Verify that this meets our requirements. Check only.”</blockquote></div><a class="download" href="downloads/verify.zip" download>Download ZIP <span aria-hidden="true">↘</span></a></article>
+      </div>
+    </section>
+    <section id="install" class="section wrap">
+      <div class="section-heading"><h2>Get them into your workflow.</h2><p>Choose your AI product. The install method depends on your harness and account capabilities.</p></div>
+      <div class="install-card">
+        <div class="install-options" role="tablist" aria-label="Choose your AI platform">
+          <button role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="true" type="button">Claude</button>
+          <button role="tab" id="tab-claude-code" aria-controls="panel-claude-code" aria-selected="false" tabindex="-1" type="button">Claude Code</button>
+          <button role="tab" id="tab-codex" aria-controls="panel-codex" aria-selected="false" tabindex="-1" type="button">Codex</button>
+          <button role="tab" id="tab-hermes" aria-controls="panel-hermes" aria-selected="false" tabindex="-1" type="button">Hermes</button>
+          <button role="tab" id="tab-chatgpt" aria-controls="panel-chatgpt" aria-selected="false" tabindex="-1" type="button">ChatGPT</button>
+          <button role="tab" id="tab-other" aria-controls="panel-other" aria-selected="false" tabindex="-1" type="button">Other</button>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude" tabindex="0">
+          <h3>Claude</h3>
+          <ol><li>Download the individual skill ZIPs above.</li><li>Open Plugins and choose the upload option, or find Customize → Skills in your interface.</li><li>Upload the skill files, enable them, and try a request using the skill's name.</li></ol>
+          <a class="textlink" href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Official installation guide ↗</a>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-claude-code" aria-labelledby="tab-claude-code" tabindex="0" hidden>
+          <h3>Claude Code</h3>
+          <ol><li>Download and extract the complete pack.</li><li>Copy the five skill directories into <code>~/.claude/skills/</code> (or <code>.claude/skills/</code> for this project only).</li><li>Discover the skills in a new session if necessary, then try <code>/recap</code>.</li></ol>
+          <a class="textlink" href="https://code.claude.com/docs/en/skills">Official skill documentation ↗</a>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-codex" aria-labelledby="tab-codex" tabindex="0" hidden>
+          <h3>Codex</h3>
+          <ol><li>Download and extract the complete pack.</li><li>Copy the five skill directories into <code>~/.agents/skills/</code>, or <code>.agents/skills/</code> for a project.</li><li>Open a fresh session if necessary and select the skill or request <code>$recap</code>.</li></ol>
+          <p class="note">The path can differ in older or customized versions.</p>
+          <a class="textlink" href="https://developers.openai.com/api/reference/cli">Official installation guidance ↗</a>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-hermes" aria-labelledby="tab-hermes" tabindex="0" hidden>
+          <h3>Hermes</h3>
+          <ol><li>Download and extract the complete pack.</li><li>Copy the five skill directories into <code>~/.hermes/skills/</code> or the active profile's configured skills directory.</li><li>Start a new session and confirm the skills are available.</li></ol>
+          <a class="textlink" href="https://hermes-agent.nousresearch.com/docs/user-guide/skills/bundled/software-development/software-development-hermes-agent-skill-authoring">Official skill authoring guide ↗</a>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-chatgpt" aria-labelledby="tab-chatgpt" tabindex="0" hidden>
+          <h3>ChatGPT</h3>
+          <ol><li>If your account has a Skills tab in Plugins, open it.</li><li>Choose Add → Upload from your computer, then upload each skill.</li><li>If native skills are not available in your account or workspace, use the prompt version instead.</li></ol>
+          <a class="textlink" href="https://help.openai.com/en/articles/20001066-skills-in-chatgpt">Official ChatGPT Skills guide ↗</a>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-other" aria-labelledby="tab-other" tabindex="0" hidden>
+          <h3>Other assistants</h3>
+          <p>No native skills? Use the plain-text version in your chat. It does not require installation and may not persist between conversations.</p>
+          <a class="textlink" href="downloads/PROMPTS.md" download>Download the copy-and-paste prompts ↘</a>
+        </div>
+      </div>
+      <div class="agent-tip">
+        <div><h3>Let your agent do the installation.</h3><p>For a tool-enabled agent with access to the downloaded pack, copy this instruction. Review any proposed file changes.</p></div>
+        <div class="copybox"><pre id="install-prompt">Inspect the five skills in this pack. Identify the user-level skills directory for your current harness and version. Install all five without overwriting existing skills or changing unrelated configuration. Ask before replacing anything. Confirm the installed paths and whether the skills are discoverable. If you lack installation permissions, explain the manual steps instead.</pre><button id="copy" type="button">Copy instruction</button><span id="copy-status" role="status" aria-live="polite"></span></div>
+      </div>
+      <p class="note">Native skill installation and invocation vary by product and version. A typical chat upload alone may not install a persistent skill. Runtime compatibility testing is still in progress for this preview.</p>
+    </section>
+    <footer class="footer wrap">
+      <div><strong>AI Builder Skills</strong><p>Made for people building with AI. Created from <a class="textlink" href="https://github.com/lldenriquez">Lance Lian Enriquez</a>'s workflow. Special thanks to <a class="textlink" href="https://x.com/poteto/status/2122774297840398639">Lauren Tan (@poteto)</a> for inspiring the dictation and restatement practice.</p></div>
+      <div class="footer-links"><a href="https://github.com/lldenriquez/ai-builder-skills">GitHub source</a><a href="downloads/CREDITS.md">Credits</a><a href="downloads/LICENSE.txt">MIT license</a></div>
+    </footer>
+  </main>
+  <script>
+  const tabs = Array.from(document.querySelectorAll('[role=tab]'));
+  function activate(tab, focus=false) {
+    tabs.forEach(t => {
+      const active = t === tab;
+      t.setAttribute('aria-selected', String(active));
+      t.tabIndex = active ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !active;
+    });
+    if(focus) tab.focus();
+  }
+  tabs.forEach((tab,i) => {
+    tab.addEventListener('click', () => activate(tab));
+    tab.addEventListener('keydown', e => {
+      let next = e.key === 'ArrowRight' ? (i+1)%tabs.length : e.key === 'ArrowLeft' ? (i-1+tabs.length)%tabs.length : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length-1 : null;
+      if(next !== null){e.preventDefault(); activate(tabs[next],true);}
+    });
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    const el = document.getElementById('install-prompt');
+    const status = document.getElementById('copy-status');
+    try { if (!navigator.clipboard) throw Error(); await navigator.clipboard.writeText(el.textContent); status.textContent = 'Copied.'; }
+    catch { const range = document.createRange(); range.selectNodeContents(el); const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range); status.textContent = 'Text selected. Use your device’s copy command.'; }
+  });
+  </script>
+</body>
+</html>
