@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recap"
+  short_description: "Recover project context and next steps"
+  default_prompt: "Use $recap to summarise our current project state."
