@@ -1,0 +1,4 @@
+interface:
+  display_name: "Challenge"
+  short_description: "Stress-test an approach and assumptions"
+  default_prompt: "Use $challenge to critically evaluate this approach."
