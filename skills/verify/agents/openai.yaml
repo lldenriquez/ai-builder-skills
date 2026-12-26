@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify"
+  short_description: "Check delivered work against requirements"
+  default_prompt: "Use $verify to check the actual result against the agreed requirements."
